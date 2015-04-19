@@ -44,11 +44,12 @@ Why is it helpful, even within our daily live to have some theories? Why is it h
 
 How do we get to a theory?
 
-- [ ]We are getting to a theory through reading.
-- [x]We are getting inductively to a theory.
-- [x]We are getting deductively to a theory.
-- [ ]In reference to Charles Sanders Peirce, it is as well possible to get abductively a theory of design.
-- [ ]Not all of this is right, the only way to get to a theory of design is studying nature
+- [ ] We are getting to a theory through reading.
+- [x] We are getting inductively to a theory.
+- [x] We are getting deductively to a theory.
+- [x] In reference to Charles Sanders Peirce, it is as well possible to get abductively a theory of design.
+- [ ] Not all of this is right, the only way to get to a theory of design is studying nature
+
 * Inductive
 * Deductive
 * Intuition
