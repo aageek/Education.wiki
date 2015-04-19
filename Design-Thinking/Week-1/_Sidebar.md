@@ -1,4 +1,4 @@
-**[HOME](Home)** > **[Design Thinking](Design-Thinking)** > **[Week 1](Week-1)**
+**[HOME](Home)** > **[Dummy Class](Dummy-Class)** > **[Week 1](Week-1)**
 
 **Week 1** 
  
