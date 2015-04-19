@@ -3,3 +3,5 @@
 
 * [[Dummy Class]]
 
+* [[Course Name]]
+
