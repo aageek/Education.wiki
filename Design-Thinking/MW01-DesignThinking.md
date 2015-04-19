@@ -14,9 +14,7 @@ What is your definition of Design Today?
 
 - Design Systems
 
-![][1]
-
-[1]: images/mw01-designthinking/summary-content-week-one.jpg
+![](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/images/summary-content-week-one.jpg)
 
 ## Design Process
 
@@ -28,9 +26,7 @@ Designers Today
 
 [http://www.ted.com/talks/tim_brown_urges_designers_to_think_big](http://www.ted.com/talks/tim_brown_urges_designers_to_think_big)
 
-![][2]
-
-[2]: images/mw01-designthinking/design-process.png
+![](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/images/design-process.png)
 
 ## Artifact and Design
 
@@ -84,6 +80,4 @@ Design involves solving problems, creating something new, or transforming less d
 
 [http://design.osu.edu/carlson/id785/friedman.pdf](http://design.osu.edu/carlson/id785/friedman.pdf)
 
-![][3]
-
-[3]: images/mw01-designthinking/design-theory-.jpg
+![](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/images/design-theory-.jpg)
