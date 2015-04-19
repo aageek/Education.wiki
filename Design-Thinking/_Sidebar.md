@@ -1,7 +1,7 @@
-**[HOME](Home)** > **[Design Thinking](Design-Thinking)**
+**[HOME](Home)** > **[Design Thinking - MOOC](Design-Thinking)**
 
 **Design Thinking** 
-  * [[Week 1]]
-  * [[Week 2]]
-  * [[Week 3]]
-  * [[Week 4]]
+  * [[MW01-DesignThinking]]
+  * [[MW02-DesignThinking]]
+  * [[MW03-DesignThinking]]
+  * [[MW05-DesignThinking]]
