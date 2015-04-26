@@ -484,17 +484,15 @@ To Weaver, however, a sizable number of factors are interrelated in a complicate
 
 
 
-Meyer, Rudi. ‘‘Large System Theory, Actor Network Theory, and Relations in Design.’ European Academy of Design, n.d.
-
-Large System Tehory
-
+Meyer, Rudi. ‘‘Large System Theory, Actor Network Theory, and Relations in Design.’ European Academy of Design, 
 [http://ead.verhaag.net/fullpapers/ead06_id118_3.pdf.](http://ead.verhaag.net/fullpapers/ead06_id118_3.pdf.)
 
 Mikulecky, Don C. ‘The Emergence of Complexity: Science Coming of Age or Science Growing Old?’ Computers & Chemistry 25, no. 4 (June 2001): 341–348.
 
-Weaver, Warren. ‘Science and Complexity.’ American Scientist 36 (1948): 536–544.
+[Weaver, Warren: Science and Complexity American Scientist 36 (1948): 536–544.](http://philoscience.unibe.ch/documents/uk/weaver1948.pdf) - [Alternative Link](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/Reference/Science%20and%20complexity.pdf)
 
-Prof. Oliver Szasz (instructor) · 5 months ago Unit related
+
+
 
 What is a system? And why is system design important?
 
@@ -522,7 +520,9 @@ Why do we have some problems with organized complexity?
 
 References and Attachments
 
-Weaver, Warren: Science and Complexity American Scientist 36 (1948): 536–544.
+[Weaver, Warren: Science and Complexity American Scientist 36 (1948): 536–544.](http://philoscience.unibe.ch/documents/uk/weaver1948.pdf)
+
+[Alternative Link](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/Reference/Science%20and%20complexity.pdf)
 
 ## Chapter 6 / Lesson 4 : Design Systems 
 
@@ -530,7 +530,7 @@ Where do we find wicked problems?
 
 Wicked problems are not easy to tackle, where do we find them?
 
-[TEST](URL)
+
 
 References and Attachments
 
