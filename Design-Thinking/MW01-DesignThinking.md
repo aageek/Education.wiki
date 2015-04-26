@@ -534,4 +534,6 @@ Wicked problems are not easy to tackle, where do we find them?
 
 References and Attachments
 
-HORST W. J. RITTEL Professor of the Science of Design, University of California, Berkeley MELVIN M. WEBBER : Dilemmas in a General Theory of Planning
+![HORST W. J. RITTEL Professor of the Science of Design, University of California, Berkeley MELVIN M. WEBBER : Dilemmas in a General Theory of Planning](http://www.uctc.net/mwebber/Rittel+Webber+Dilemmas+General_Theory_of_Planning.pdf)
+
+![Alternative Link](http://www.uctc.net/mwebber/Rittel+Webber+Dilemmas+General_Theory_of_Planning.pdf) 
