@@ -530,10 +530,10 @@ Where do we find wicked problems?
 
 Wicked problems are not easy to tackle, where do we find them?
 
-
+[TEST](URL)
 
 References and Attachments
 
-![HORST W. J. RITTEL Professor of the Science of Design, University of California, Berkeley MELVIN M. WEBBER : Dilemmas in a General Theory of Planning](http://www.uctc.net/mwebber/Rittel+Webber+Dilemmas+General_Theory_of_Planning.pdf)
+[HORST W. J. RITTEL Professor of the Science of Design, University of California, Berkeley MELVIN M. WEBBER : Dilemmas in a General Theory of Planning](http://www.uctc.net/mwebber/Rittel+Webber+Dilemmas+General_Theory_of_Planning.pdf)]
 
-![Alternative Link](http://www.uctc.net/mwebber/Rittel+Webber+Dilemmas+General_Theory_of_Planning.pdf) 
+[Alternative Link](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/Reference/Rittel%2BWebber%2BDilemmas%2BGeneral_Theory_of_Planning.pdf) 
