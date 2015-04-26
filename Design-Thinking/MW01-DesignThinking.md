@@ -95,9 +95,8 @@ The Semantic Turn, what is it?
 
 Is the description of a trajectory of artificiality a model of something, of which we call design, or is it something we can observe, and therefore we consider it as true?
 
-![][4]
+![](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/images/chapter-4---lesson-2---design-models-and-theory-.png)
 
-[4]: images/mw01-designthinking/chapter-4---lesson-2---design-models-and-theory-.png
 
 What is Design Theory  ?
 
@@ -136,13 +135,7 @@ Artifact publishes academic articles, short research notes, review articles, and
 What does the trajectory of artificiality comprehend?
 
 
-
-
-
-![][5]
-
-[5]: images/mw01-designthinking/chapter-4---lesson-3--design-models-and-theory-.png
-
+![](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/images/chapter-4---lesson-3--design-models-and-theory-.png)
 ## Chapter 4 / Lesson 3 : References and Attachments
 
 
@@ -441,9 +434,7 @@ Kenneth Frampton: Modern Architecture: A Critical History
 
 Although written mainly about the development of architecture from the late 19th up to the late 20th century, this book describes the broad changes that affected industrial and graphic design, as well as fine arts.
 
-![][6]
-
-[6]: images/mw01-designthinking/chapter-5---lesson-4---design-as-a-discipline-.png
+![](https://github.com/aageek/Education/blob/master/DesignThinking/mw01-designthinking/images/chapter-5---lesson-4---design-as-a-discipline-.png)
 
 ## Chapter 6 / Lesson 1 : Design Systems 
 
